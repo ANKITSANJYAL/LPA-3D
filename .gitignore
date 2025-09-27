@@ -1,0 +1,123 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+zero123/
+venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+shap_e_model_cache/
+shap-e/
+
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# mypy
+.mypy_cache/
+.dmypy.json
+.dmypy.json.*/
+
+# Pyre type checker
+.pyre/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Model/data files
+*.ckpt
+*.pth
+*.onnx
+*.npz
+*.h5
+*.pt
+*.pkl
+*.joblib
+*.npy
+*.pb
+*.tflite
+*.mlmodel
+*.weights
+*.bin
+*.safetensors
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+*.old
+*.orig
+
+# Gradio cache
+gradio_cached_examples/
+
+# Environment variables
+.env
+.env.*
+
+# Output folders
+outputs/
+results/
+logs/
+
+# Hugging Face cache
+huggingface/
+
+# Zero123/TripoSR/other model folders
+zero123/
+triposr/
+
+# Ignore proposal and notes
+proposal.txt
+notes.txt
